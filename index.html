@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آلة حاسبة تفاعلية | JavaScript</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>المهمة 01 - آلة حاسبة تفاعلية</h1>
+            <p>الأسبوع 08 — أساسيات JavaScript</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="calculator">
+
+            <h2>JAVASCRIPT آلة حاسبة بلغة</h2>
+
+            <div class="display">
+                <input type="text" id="display" value="0" readonly aria-label="شاشة الآلة الحاسبة">
+            </div>
+
+            <div class="buttons">
+
+                <button class="clear" data-action="clear">C</button>
+                <button class="delete" data-action="delete">⌫</button>
+                <button class="operator" data-action="percent">%</button>
+                <button class="operator" data-value="/">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button class="operator" data-value="*">×</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button class="operator" data-value="-">−</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button class="operator" data-value="+">+</button>
+
+                <button class="zero" data-value="0">0</button>
+                <button data-value=".">.</button>
+                <button class="equals" data-action="calculate">=</button>
+
+            </div>
+
+        </section>
+
+        <section class="keyboard-info">
+            <h3>اختصارات لوحة المفاتيح</h3>
+            <p>
+                استخدم <span>0–9</span> لإدخال الأرقام،
+                و <span>+ − * /</span> للعمليات الحسابية،
+                و <span>Enter</span> أو <span>=</span> لحساب النتيجة،
+                و <span>Escape</span> للمسح،
+                و <span>Backspace</span> لحذف آخر رقم.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        جامعة الأقصى — تصميم وإدارة مواقع الإنترنت 1
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
